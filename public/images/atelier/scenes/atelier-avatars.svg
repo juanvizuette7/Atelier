@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8DD2EA"/><stop offset="1" stop-color="#DDF4FA"/></linearGradient>
+    <pattern id="dots" width="68" height="68" patternUnits="userSpaceOnUse"><circle cx="13" cy="16" r="2.3" fill="#fff" opacity=".8"/><circle cx="52" cy="51" r="1.5" fill="#fff" opacity=".7"/></pattern>
+  </defs>
+  <rect width="1400" height="900" fill="url(#sky)"/><rect width="1400" height="900" fill="url(#dots)"/>
+  <path d="M0 600 180 450l130 103 170-175 155 155 160-132 172 154 166-165 156 130 111-72v452H0Z" fill="#BCE7F2"/>
+  <path d="M0 700 174 575l151 103 162-108 153 114 156-104 160 105 157-94 148 88 139-77v298H0Z" fill="#F8FDFE"/>
+  <path d="M270 128q420 195 865-2" stroke="#218A60" stroke-width="11" stroke-linecap="round"/>
+  <g fill="#fff"><path d="m390 174 45 4-19 67Z"/><path d="m540 225 45 1-20 67Z"/><path d="m693 240 45-5-13 69Z"/><path d="m845 196 45-12-9 70Z"/></g>
+  <g transform="translate(55 465) scale(.86)"><path d="m112 0-67 126h40L2 235h76L-8 354h243l-83-119h76l-81-109h40Z" fill="#18885A"/><g fill="#FFD451"><circle cx="104" cy="77" r="9"/><circle cx="43" cy="176" r="8"/><circle cx="170" cy="204" r="9"/></g><g fill="#ED5964"><circle cx="143" cy="125" r="9"/><circle cx="104" cy="232" r="8"/></g></g>
+  <g transform="translate(1125 392) scale(.86)"><path d="m112 0-67 126h40L2 235h76L-8 354h243l-83-119h76l-81-109h40Z" fill="#18885A"/><g fill="#FFD451"><circle cx="104" cy="77" r="9"/><circle cx="43" cy="176" r="8"/><circle cx="170" cy="204" r="9"/></g><g fill="#ED5964"><circle cx="143" cy="125" r="9"/><circle cx="104" cy="232" r="8"/></g></g>
+  <path d="m700 285 15 30 34 5-25 24 6 34-30-16-30 16 6-34-25-24 34-5Z" fill="#FFD451" stroke="#fff" stroke-width="5"/>
+  <g transform="translate(190 748)"><rect width="104" height="93" rx="3" fill="#ED5964"/><rect x="43" width="18" height="93" fill="#fff"/><rect y="38" width="104" height="18" fill="#fff"/></g>
+  <g transform="translate(1090 750)"><rect width="110" height="97" rx="3" fill="#FFD451"/><rect x="46" width="18" height="97" fill="#fff"/><rect y="40" width="110" height="18" fill="#fff"/></g>
+</svg>

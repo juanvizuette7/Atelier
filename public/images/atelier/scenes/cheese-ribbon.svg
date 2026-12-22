@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 140" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cheese" x1="800" y1="0" x2="800" y2="140" gradientUnits="userSpaceOnUse"><stop stop-color="#FFDE68"/><stop offset=".55" stop-color="#F6C13C"/><stop offset="1" stop-color="#EBAE29"/></linearGradient>
+  </defs>
+  <path d="M0 0C89 0 110 6 190 5C270 4 320 0 400 4C480 8 530 12 610 8C690 4 740 0 820 4C900 8 950 12 1030 8C1110 4 1160 0 1240 4C1320 8 1370 12 1450 8C1515 4 1555 2 1600 4V140C1530 140 1490 132 1420 134C1340 136 1290 140 1210 138C1130 136 1080 132 1000 135C920 138 870 140 790 138C710 136 660 132 580 135C500 138 450 140 370 138C290 136 240 132 160 135C90 138 45 140 0 140Z" fill="#704127"/>
+  <path d="M0 3C89 3 110 9 190 8C270 7 320 3 400 7C480 11 530 15 610 11C690 7 740 3 820 7C900 11 950 15 1030 11C1110 7 1160 3 1240 7C1320 11 1370 15 1450 11C1515 7 1555 5 1600 7V137C1530 137 1490 129 1420 131C1340 133 1290 137 1210 135C1130 133 1080 129 1000 132C920 135 870 137 790 135C710 133 660 129 580 132C500 135 450 137 370 135C290 133 240 129 160 132C90 135 45 137 0 137Z" fill="url(#cheese)" stroke="#704127" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M50 27C180 16 270 34 350 25M1245 25C1375 14 1460 32 1550 21" stroke="#FFE98C" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+  <g fill="#C98120" opacity=".7">
+    <ellipse cx="105" cy="80" rx="12" ry="8" transform="rotate(-16 105 80)"/><ellipse cx="218" cy="51" rx="9" ry="6"/><ellipse cx="330" cy="82" rx="14" ry="9" transform="rotate(15 330 82)"/><ellipse cx="438" cy="50" rx="10" ry="7"/><ellipse cx="548" cy="82" rx="13" ry="8" transform="rotate(-13 548 82)"/><ellipse cx="657" cy="51" rx="9" ry="6"/><ellipse cx="768" cy="82" rx="14" ry="9" transform="rotate(15 768 82)"/><ellipse cx="878" cy="50" rx="10" ry="7"/><ellipse cx="986" cy="82" rx="13" ry="8" transform="rotate(-13 986 82)"/><ellipse cx="1098" cy="51" rx="9" ry="6"/><ellipse cx="1208" cy="82" rx="14" ry="9" transform="rotate(15 1208 82)"/><ellipse cx="1318" cy="50" rx="10" ry="7"/><ellipse cx="1427" cy="82" rx="13" ry="8" transform="rotate(-13 1427 82)"/><ellipse cx="1535" cy="51" rx="9" ry="6"/>
+  </g>
+</svg>

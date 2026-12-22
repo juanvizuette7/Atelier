@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cheeseMobile" x1="250" y1="0" x2="250" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#FFDE68"/><stop offset=".55" stop-color="#F6C13C"/><stop offset="1" stop-color="#EBAE29"/></linearGradient>
+  </defs>
+  <path d="M0 0C46 0 72 5 126 4C180 3 200 0 250 0C300 0 326 5 374 4C422 3 454 0 500 0V220C454 220 422 214 374 216C326 218 300 220 250 220C200 220 180 218 126 216C72 214 46 220 0 220Z" fill="#704127"/>
+  <path d="M0 3C46 3 72 8 126 7C180 6 200 3 250 3C300 3 326 8 374 7C422 6 454 3 500 3V217C454 217 422 211 374 213C326 215 300 217 250 217C200 217 180 215 126 213C72 211 46 217 0 217Z" fill="url(#cheeseMobile)" stroke="#704127" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 29c32-7 58-3 82 2M392 193c28 4 52 1 80-5" stroke="#FFE98C" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#C98120" opacity=".7"><ellipse cx="38" cy="86" rx="9" ry="6"/><ellipse cx="62" cy="154" rx="10" ry="7" transform="rotate(-12 62 154)"/><ellipse cx="462" cy="73" rx="10" ry="7"/><ellipse cx="440" cy="142" rx="9" ry="6" transform="rotate(12 440 142)"/></g>
+</svg>

@@ -1,0 +1,9 @@
+# Carpetas temporales de pruebas
+.edge-*/
+
+# Capturas y evidencias de pruebas
+*-check.png
+*-proof.png
+*-final.png
+garland-desktop.png
+garland-mobile.png

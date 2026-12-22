@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#83cfe8"/><stop offset=".68" stop-color="#c9edf4"/><stop offset="1" stop-color="#fff5dc"/></linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#e5f5f4"/></linearGradient>
+    <radialGradient id="cheese" cx="0" cy="0" r="1" gradientTransform="matrix(0 330 -330 0 450 530)" gradientUnits="userSpaceOnUse"><stop stop-color="#ffe18a"/><stop offset="1" stop-color="#ffd25a" stop-opacity=".2"/></radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h900v1200H0z"/>
+  <g fill="#fff" opacity=".72"><circle cx="84" cy="125" r="5"/><circle cx="178" cy="238" r="3"/><circle cx="758" cy="118" r="4"/><circle cx="820" cy="298" r="5"/><circle cx="105" cy="420" r="4"/><circle cx="715" cy="472" r="3"/><circle cx="230" cy="90" r="3"/><circle cx="637" cy="250" r="4"/><circle cx="360" cy="330" r="3"/></g>
+  <path d="M0 720c150-80 277-57 414 4 136 61 280 55 486-36v512H0V720Z" fill="url(#snow)"/>
+  <path d="M0 750c164-65 277-36 416 21 143 58 289 39 484-43" stroke="#fff" stroke-opacity=".9" stroke-width="17" stroke-linecap="round"/>
+  <g fill="#fff" opacity=".85"><circle cx="180" cy="680" r="8"/><circle cx="735" cy="650" r="7"/><circle cx="685" cy="805" r="6"/><circle cx="240" cy="760" r="5"/><circle cx="620" cy="730" r="5"/></g>
+  <g transform="translate(58 660)">
+    <path d="m112 0-67 126h40L2 235h76L-8 354h243l-83-119h76l-81-109h40Z" fill="#23845f"/>
+    <path d="M49 124h132M22 235h186" stroke="#d9f1dc" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#ffd451"><circle cx="104" cy="77" r="9"/><circle cx="43" cy="176" r="8"/><circle cx="170" cy="204" r="9"/></g>
+  </g>
+  <g transform="translate(690 690) scale(.78)">
+    <path d="m112 0-67 126h40L2 235h76L-8 354h243l-83-119h76l-81-109h40Z" fill="#23845f"/>
+    <path d="M49 124h132M22 235h186" stroke="#d9f1dc" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#ffd451"><circle cx="104" cy="77" r="9"/><circle cx="43" cy="176" r="8"/><circle cx="170" cy="204" r="9"/></g>
+  </g>
+  <g fill="#fff" opacity=".86"><circle cx="286" cy="790" r="8"/><circle cx="610" cy="844" r="7"/><circle cx="360" cy="910" r="5"/><circle cx="540" cy="760" r="6"/></g>
+</svg>
