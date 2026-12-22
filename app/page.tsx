@@ -35,7 +35,7 @@ function WhatsAppMark() {
 
 function Brand() {
   return (
-    <a className="brand" href="#inicio" aria-label="Atelier del Sabor, inicio">
+    <a className="brand" href="#inicio" aria-label="Atelier, inicio">
       <Image className="brand-logo" src="/images/atelier/Atelier_logo.png" alt="" width={2048} height={768} priority />
     </a>
   );
@@ -111,7 +111,7 @@ function WelcomeScreen({ onBuy }: { onBuy: () => void }) {
       </div>
 
       <footer className="welcome-footer">
-        <span className="footer-brand">ATELIER DEL SABOR</span>
+        <span className="footer-brand">ATELIER</span>
         <span className="footer-categories">Tablas &#183; Cajas gourmet &#183; Momentos especiales</span>
         <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">
           <WhatsAppMark /> Pedidos: 321 530 2158
@@ -201,7 +201,7 @@ function AvatarScreen({
         </div>
       </section>
       <footer className="welcome-footer avatar-footer">
-        <span className="footer-brand">ATELIER DEL SABOR</span>
+        <span className="footer-brand">ATELIER</span>
         <span className="footer-categories">Tablas &#183; Cajas gourmet &#183; Momentos especiales</span>
         <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">
           <WhatsAppMark /> Pedidos: 321 530 2158
@@ -287,7 +287,7 @@ function CartDrawer({
     return details.join("\n\n");
   }).join("\n\n");
   const message = encodeURIComponent(
-    `\u00a1Hola, Atelier del Sabor!\n\nQuisiera realizar el siguiente pedido:\n\n${orderItems}\n\nMuchas gracias!`,
+    `\u00a1Hola, Atelier!\n\nQuisiera realizar el siguiente pedido:\n\n${orderItems}\n\nMuchas gracias!`,
   );
 
   return (
@@ -307,7 +307,7 @@ function CartDrawer({
       >
         <div className="cart-header">
           <div>
-            <p className="eyebrow">ATELIER DEL SABOR</p>
+            <p className="eyebrow">ATELIER</p>
             <h2>Mi pedido <span>({count})</span></h2>
           </div>
           <button className="close-action" onClick={onClose} aria-label="Cerrar pedido"><X /></button>
@@ -519,7 +519,7 @@ export default function Home() {
           href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_GREETING)}`}
           target="_blank"
           rel="noreferrer"
-          aria-label="Escribir por WhatsApp a Atelier del Sabor"
+          aria-label="Escribir por WhatsApp a Atelier"
           title="Escríbenos por WhatsApp"
         >
           <WhatsAppMark />

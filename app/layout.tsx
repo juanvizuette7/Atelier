@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Atelier del Sabor | El arte de compartir",
+  title: "Atelier | El arte de compartir",
   description: "Tablas de quesos, charcutería y cajas gourmet para compartir momentos especiales.",
 };
 
